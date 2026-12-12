@@ -1,0 +1,55 @@
+[build-system]
+requires = ["setuptools>=77.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spider-web-optimizer"
+version = "0.1.0"
+description = "Nature-inspired Spider Web Vibration Optimizer (SWVO) built from scratch in Python and NumPy."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+authors = [
+    { name = "tme$leocladipme@ecds" }
+]
+keywords = ["optimization", "metaheuristic", "swarm-intelligence", "numpy", "machine-learning"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+# Core install stays lightweight: NumPy only
+dependencies = [
+    "numpy>=1.24",
+]
+
+[project.optional-dependencies]
+viz = [
+    "matplotlib>=3.7",
+    "pillow>=10.0",
+]
+benchmark = [
+    "scipy>=1.11",
+    "matplotlib>=3.7",
+]
+dev = [
+    "pytest>=7.4",
+    "matplotlib>=3.7",
+    "pillow>=10.0",
+    "scipy>=1.11",
+]
+
+[project.urls]
+Homepage = "https://github.com/triveditr1013/spider-web-optimizer"
+Repository = "https://github.com/triveditr1013/spider-web-optimizer"
+Issues = "https://github.com/triveditr1013/spider-web-optimizer/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
